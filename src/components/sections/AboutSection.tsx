@@ -27,31 +27,57 @@ function AboutSection() {
   return (
     <section
       id="sobre-mi"
-      className="py-24"
+      className="py-24 bg-white"
     >
 
       <Container>
 
-        <SectionTitle
-          title="Sobre mí"
-          description="Una combinación de experiencia operativa, curiosidad tecnológica y enfoque en mejora de procesos."
-        />
+        <div className="mb-16">
+          <p className="text-center text-blue-600 font-semibold mb-3">Sobre mí</p>
+          <SectionTitle
+            title="Mi historia y motivación"
+            description="Una combinación de experiencia operativa, curiosidad tecnológica y enfoque en mejora de procesos."
+            centered
+          />
+        </div>
 
+        <div className="mb-16 max-w-3xl mx-auto text-center">
 
-        <div className="mt-10">
-
-          <p className="text-lg text-slate-600 max-w-4xl">
-            Soy una persona orientada a identificar problemas,
-            ordenar procesos y buscar soluciones mediante tecnología.
-            Mi objetivo es ayudar a empresas a reducir tareas manuales,
-            mejorar la organización y aprovechar mejor su información.
+          <p className="text-lg text-slate-600 leading-relaxed">
+            Soy una persona orientada a identificar problemas, ordenar procesos y buscar soluciones mediante tecnología.
+            Mi objetivo es ayudar a empresas a reducir tareas manuales, mejorar la organización y aprovechar mejor su información.
           </p>
 
+        </div>
+
+        <div className="grid gap-6 md:grid-cols-3">
+
+          {highlights.map((item) => (
+
+            <Card key={item.title}>
+
+              <h3 className="text-lg font-bold text-slate-900">
+                {item.title}
+              </h3>
+
+              <p className="mt-4 text-slate-600 leading-relaxed">
+                {item.description}
+              </p>
+
+            </Card>
+
+          ))}
 
         </div>
 
 
-        <div className="mt-12 grid gap-6 md:grid-cols-3">
+      </Container>
+
+    </section>
+  );
+}
+
+export default AboutSection;
 
 
           {highlights.map((item) => (

@@ -57,13 +57,80 @@ function CasesSection() {
 
       <Container>
 
-        <SectionTitle
-          title="Casos de uso"
-          description="Ejemplos de cómo la automatización puede aplicarse a diferentes tipos de empresas y procesos."
-        />
+        <div className="mb-16">
+          <p className="text-center text-blue-600 font-semibold mb-3">Casos</p>
+          <SectionTitle
+            title="Historias de éxito en automatización"
+            description="Ejemplos de cómo la automatización puede aplicarse a diferentes tipos de empresas y procesos."
+            centered
+          />
+        </div>
+
+        <div className="grid gap-6">
+
+          {cases.map((item) => {
+
+            const Icon = item.icon;
+
+            return (
+
+              <Card key={item.title}>
+
+                <div className="flex items-start gap-6">
+
+                  <div className="flex-shrink-0">
+                    <Icon
+                      size={44}
+                      className="text-blue-600"
+                    />
+                  </div>
+
+                  <div className="flex-1">
+
+                    <h3 className="text-xl font-bold text-slate-900">
+                      {item.title}
+                    </h3>
+
+                    <p className="mt-2 font-semibold text-blue-600 text-sm">
+                      {item.industry}
+                    </p>
+
+                    <div className="mt-4 space-y-3 text-slate-600 text-sm">
+
+                      <p>
+                        <strong className="text-slate-900">Problema:</strong> {item.problem}
+                      </p>
+
+                      <p>
+                        <strong className="text-slate-900">Solución:</strong> {item.solution}
+                      </p>
+
+                      <p>
+                        <strong className="text-slate-900">Impacto:</strong> {item.result}
+                      </p>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </Card>
+
+            );
+
+          })}
+
+        </div>
 
 
-        <div className="mt-12 grid gap-6">
+      </Container>
+
+    </section>
+  );
+}
+
+export default CasesSection;
 
           {cases.map((item) => {
 

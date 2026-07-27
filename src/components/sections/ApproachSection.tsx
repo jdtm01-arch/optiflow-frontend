@@ -1,6 +1,7 @@
 import Container from "../ui/Container";
 import SectionTitle from "../ui/SectionTitle";
 import Card from "../ui/Card";
+import { motion } from "framer-motion";
 
 function ApproachSection() {
 
@@ -35,34 +36,42 @@ function ApproachSection() {
   return (
     <section
       id="enfoque"
-      className="py-24"
+      className="py-24 bg-slate-950 text-white"
     >
 
       <Container>
 
-        <SectionTitle
-          title="Mi enfoque"
-          description="La automatización efectiva comienza entendiendo el problema, no instalando una herramienta."
-        />
+        <div className="mb-16">
+          <p className="text-center text-blue-400 font-semibold mb-3">Cómo funciona</p>
+          <SectionTitle
+            theme="dark"
+            title="En 4 pasos hacia la automatización"
+            description="Mi enfoque garantiza que la solución sea efectiva, personalizada y sostenible."
+            centered
+          />
+        </div>
 
+        <div className="grid gap-6 md:grid-cols-4">
 
-        <div className="mt-12 grid gap-6 md:grid-cols-4">
+          {steps.map((step, idx) => (
 
-          {steps.map((step) => (
+            <Card key={step.number} className="bg-slate-900 border-slate-700 hover:border-blue-500/50">
 
-            <Card key={step.number}>
-
-              <span className="text-blue-600 font-bold text-xl">
+              <motion.div
+                initial={{ scale: 0.5, opacity: 0 }}
+                whileInView={{ scale: 1, opacity: 1 }}
+                viewport={{ once: true }}
+                transition={{ delay: idx * 0.1 }}
+                className="text-5xl font-bold bg-gradient-to-r from-blue-400 to-indigo-500 bg-clip-text text-transparent mb-4"
+              >
                 {step.number}
-              </span>
+              </motion.div>
 
-
-              <h3 className="mt-4 text-xl font-bold">
+              <h3 className="text-xl font-bold text-white">
                 {step.title}
               </h3>
 
-
-              <p className="mt-4 text-slate-600">
+              <p className="mt-3 text-slate-300 leading-relaxed">
                 {step.description}
               </p>
 

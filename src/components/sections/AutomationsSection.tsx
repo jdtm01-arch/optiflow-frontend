@@ -52,18 +52,79 @@ function AutomationsSection() {
   return (
     <section
       id="automatizaciones"
-      className="py-24 bg-slate-50"
+      className="py-24 bg-white"
     >
 
       <Container>
 
-        <SectionTitle
-          title="Automatizaciones empresariales"
-          description="Ejemplos de procesos donde la tecnología puede reducir trabajo manual y mejorar la operación."
-        />
+        <div className="mb-16">
+          <p className="text-center text-blue-600 font-semibold mb-3">Automatizaciones</p>
+          <SectionTitle
+            title="Automatizaciones que transforman tu negocio"
+            description="Ejemplos de procesos donde la tecnología puede reducir trabajo manual y mejorar la operación."
+            centered
+          />
+        </div>
+
+        <div className="grid gap-6 md:grid-cols-2">
 
 
-        <div className="mt-12 grid gap-6 md:grid-cols-2">
+          {automations.map((automation) => {
+
+            const Icon = automation.icon;
+
+            return (
+
+              <Card key={automation.title}>
+
+                <div className="flex items-start gap-4 mb-4">
+                  <Icon
+                    size={40}
+                    className="text-blue-600 shrink-0 mt-1"
+                  />
+                </div>
+
+                <h3 className="text-xl font-bold text-slate-900">
+                  {automation.title}
+                </h3>
+
+
+                <p className="mt-4 text-slate-600 text-sm">
+                  <strong>Problema:</strong> {automation.problem}
+                </p>
+
+
+                <p className="mt-3 text-slate-600 text-sm">
+                  <strong>Beneficio:</strong> {automation.benefit}
+                </p>
+
+
+                <div className="mt-6">
+
+                  <Button variant="secondary">
+                    ▶ Ver demo
+                  </Button>
+
+                </div>
+
+
+              </Card>
+
+            );
+
+          })}
+
+
+        </div>
+
+
+      </Container>
+
+    </section>
+  );
+}
+
+export default AutomationsSection;
 
 
           {automations.map((automation) => {
