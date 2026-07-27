@@ -55,7 +55,7 @@ function ApproachSection() {
 
           {steps.map((step, idx) => (
 
-            <Card key={step.number} className="bg-slate-900 border-slate-700 hover:border-blue-500/50 hover:bg-slate-800">
+            <Card key={step.number} className="!bg-slate-900 !border-slate-700 !border hover:!border-blue-500/50 hover:!bg-slate-800">
 
               <motion.div
                 initial={{ scale: 0.5, opacity: 0 }}
