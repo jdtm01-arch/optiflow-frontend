@@ -1,5 +1,5 @@
 import {
-  Factory,
+  //Factory,
   Users,
   ClipboardList,
 } from "lucide-react";
@@ -42,7 +42,7 @@ function CasesSection() {
   return (
     <section
       id="casos"
-      className="py-24 bg-slate-50"
+      className="py-24 bg-white"
     >
 
       <Container>

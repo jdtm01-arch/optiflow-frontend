@@ -46,7 +46,7 @@ function ServicesSection() {
   return (
     <section
       id="servicios"
-      className="py-24 bg-slate-50"
+      className="py-24 bg-slate-100"
     >
 
       <Container>

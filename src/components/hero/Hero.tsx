@@ -2,7 +2,7 @@ import Button from "../ui/Button";
 import Container from "../ui/Container";
 import HeroVisual from "./HeroVisual";
 import { motion } from "framer-motion";
-import Badge from "../ui/Badge";
+//import Badge from "../ui/Badge";
 
 function Hero() {
   return (
