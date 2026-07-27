@@ -84,22 +84,3 @@ function Hero() {
 }
 
 export default Hero;
-
-
-
-          <div className="flex justify-center">
-
-            <HeroVisual />
-
-          </div>
-
-
-        </div>
-
-      </Container>
-
-    </section>
-  );
-}
-
-export default Hero;
