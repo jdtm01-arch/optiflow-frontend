@@ -1,0 +1,142 @@
+import {
+  Factory,
+  Users,
+  ClipboardList,
+} from "lucide-react";
+
+import Container from "../ui/Container";
+import SectionTitle from "../ui/SectionTitle";
+import Card from "../ui/Card";
+
+
+function CasesSection() {
+
+  const cases = [
+    {
+      icon: Factory,
+      title: "Reporte automático de producción",
+      industry: "Empresa manufacturera",
+      problem:
+        "La gerencia recibe información de producción con retraso porque los datos se recopilan manualmente.",
+      solution:
+        "Registro digital de producción y generación automática de reportes para responsables.",
+      result:
+        "Mayor visibilidad operativa y decisiones basadas en información actualizada.",
+    },
+    {
+      icon: Users,
+      title: "Seguimiento comercial automatizado",
+      industry: "Empresa de servicios",
+      problem:
+        "Clientes interesados pueden perderse por falta de seguimiento organizado.",
+      solution:
+        "Sistema de recordatorios y alertas automáticas para el equipo comercial.",
+      result:
+        "Mejor control de oportunidades y reducción de clientes olvidados.",
+    },
+    {
+      icon: ClipboardList,
+      title: "Gestión de tareas internas",
+      industry:
+        "Empresas con varios equipos",
+      problem:
+        "Actividades importantes quedan pendientes porque no existe un seguimiento centralizado.",
+      solution:
+        "Sistema digital de tareas, responsables y estados.",
+      result:
+        "Mayor organización y cumplimiento de compromisos internos.",
+    },
+  ];
+
+
+  return (
+    <section
+      id="casos"
+      className="py-24 bg-slate-50"
+    >
+
+      <Container>
+
+        <SectionTitle
+          title="Casos de uso"
+          description="Ejemplos de cómo la automatización puede aplicarse a diferentes tipos de empresas y procesos."
+        />
+
+
+        <div className="mt-12 grid gap-6">
+
+          {cases.map((item) => {
+
+            const Icon = item.icon;
+
+            return (
+
+              <Card key={item.title}>
+
+                <div className="flex items-start gap-5">
+
+                  <Icon
+                    size={40}
+                    className="text-blue-600 shrink-0"
+                  />
+
+
+                  <div>
+
+                    <h3 className="text-xl font-bold">
+                      {item.title}
+                    </h3>
+
+
+                    <p className="mt-2 font-medium text-blue-600">
+                      {item.industry}
+                    </p>
+
+
+                    <div className="mt-5 space-y-3 text-slate-600">
+
+                      <p>
+                        <strong>
+                          Problema:
+                        </strong>{" "}
+                        {item.problem}
+                      </p>
+
+
+                      <p>
+                        <strong>
+                          Solución:
+                        </strong>{" "}
+                        {item.solution}
+                      </p>
+
+
+                      <p>
+                        <strong>
+                          Impacto:
+                        </strong>{" "}
+                        {item.result}
+                      </p>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </Card>
+
+            );
+
+          })}
+
+        </div>
+
+
+      </Container>
+
+    </section>
+  );
+}
+
+export default CasesSection;
