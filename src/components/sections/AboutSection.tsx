@@ -70,38 +70,6 @@ function AboutSection() {
 
         </div>
 
-
-      </Container>
-
-    </section>
-  );
-}
-
-export default AboutSection;
-
-
-          {highlights.map((item) => (
-
-            <Card key={item.title}>
-
-              <h3 className="text-xl font-bold">
-                {item.title}
-              </h3>
-
-
-              <p className="mt-4 text-slate-600">
-                {item.description}
-              </p>
-
-
-            </Card>
-
-          ))}
-
-
-        </div>
-
-
       </Container>
 
     </section>
