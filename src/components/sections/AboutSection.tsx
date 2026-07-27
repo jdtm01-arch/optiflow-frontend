@@ -1,22 +1,26 @@
 import Container from "../ui/Container";
 import SectionTitle from "../ui/SectionTitle";
 import Card from "../ui/Card";
+import { Briefcase, BookOpen, Lightbulb } from "lucide-react";
 
 
 function AboutSection() {
 
   const highlights = [
     {
+      icon: Briefcase,
       title: "Experiencia empresarial",
       description:
         "He trabajado dentro de organizaciones donde pude conocer de primera mano los retos operativos, la gestión diaria y la importancia de procesos ordenados.",
     },
     {
+      icon: BookOpen,
       title: "Aprendizaje autodidacta",
       description:
         "He desarrollado conocimientos en desarrollo web, automatización, integración de herramientas y creación de soluciones digitales.",
     },
     {
+      icon: Lightbulb,
       title: "Filosofía profesional",
       description:
         "Creo que la tecnología debe simplificar el trabajo de las personas y ayudar a las empresas a tomar mejores decisiones.",
@@ -45,8 +49,8 @@ function AboutSection() {
           
           <div>
             <img
-              src="https://source.unsplash.com/600x400?business,professional"
-              alt="Sobre mí"
+              src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=400&fit=crop"
+              alt="Sobre mí - Profesional"
               className="rounded-lg shadow-md w-full h-80 object-cover"
             />
           </div>
@@ -62,9 +66,12 @@ function AboutSection() {
 
         <div className="grid gap-6 md:grid-cols-3">
 
-          {highlights.map((item) => (
-
+          {highlights.map((item) => {
+            const Icon = item.icon;
+            return (
             <Card key={item.title}>
+
+              <Icon size={36} className="text-blue-600 mb-4" />
 
               <h3 className="text-lg font-bold text-slate-900">
                 {item.title}
@@ -75,8 +82,8 @@ function AboutSection() {
               </p>
 
             </Card>
-
-          ))}
+          );
+          })}
 
         </div>
 

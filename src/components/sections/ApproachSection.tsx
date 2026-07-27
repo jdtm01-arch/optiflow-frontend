@@ -55,7 +55,7 @@ function ApproachSection() {
 
           {steps.map((step, idx) => (
 
-            <Card key={step.number} className="bg-slate-900 border-slate-700 hover:border-blue-500/50">
+            <Card key={step.number} className="bg-slate-900 border-slate-700 hover:border-blue-500/50 hover:bg-slate-800">
 
               <motion.div
                 initial={{ scale: 0.5, opacity: 0 }}
@@ -71,7 +71,7 @@ function ApproachSection() {
                 {step.title}
               </h3>
 
-              <p className="mt-3 text-slate-100 leading-relaxed text-justify">
+              <p className="mt-3 text-slate-300 leading-relaxed text-justify">
                 {step.description}
               </p>
 

@@ -56,7 +56,7 @@ function CasesSection() {
           />
         </div>
 
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2 max-w-4xl mx-auto">
 
           {cases.map((item) => {
 
@@ -85,7 +85,7 @@ function CasesSection() {
                       {item.industry}
                     </p>
 
-                    <div className="mt-4 space-y-3 text-slate-600 text-sm">
+                    <div className="mt-4 space-y-3 text-slate-600 text-sm text-justify">
 
                       <p>
                         <strong className="text-slate-900">Problema:</strong> {item.problem}
