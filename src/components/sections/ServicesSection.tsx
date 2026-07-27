@@ -83,7 +83,7 @@ function ServicesSection() {
                   {service.title}
                 </h3>
 
-                <p className="mt-4 text-slate-600 leading-relaxed">
+                <p className="mt-4 text-slate-600 leading-relaxed text-justify">
                   {service.description}
                 </p>
 

@@ -46,7 +46,7 @@ function ApproachSection() {
           <SectionTitle
             theme="dark"
             title="En 4 pasos hacia la automatización"
-            description="Mi enfoque garantiza que la solución sea efectiva, personalizada y sostenible."
+            description="Nuestro enfoque garantiza que la solución sea efectiva, personalizada y sostenible."
             centered
           />
         </div>
@@ -71,7 +71,7 @@ function ApproachSection() {
                 {step.title}
               </h3>
 
-              <p className="mt-3 text-slate-300 leading-relaxed">
+              <p className="mt-3 text-slate-100 leading-relaxed text-justify">
                 {step.description}
               </p>
 

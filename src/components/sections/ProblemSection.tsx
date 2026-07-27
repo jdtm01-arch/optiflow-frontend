@@ -1,3 +1,4 @@
+import { Cog, BarChart3, Clock, TrendingUp } from "lucide-react";
 import Container from "../ui/Container";
 import SectionTitle from "../ui/SectionTitle";
 import Card from "../ui/Card";
@@ -6,25 +7,25 @@ function ProblemSection() {
 
   const problems = [
     {
-      emoji: "⚙️",
+      icon: Cog,
       title: "Procesos manuales",
       description:
         "Muchas tareas repetitivas consumen horas que podrían dedicarse a actividades de mayor valor.",
     },
     {
-      emoji: "📊",
+      icon: BarChart3,
       title: "Información dispersa",
       description:
         "Datos repartidos entre hojas de cálculo, mensajes y diferentes herramientas dificultan la gestión.",
     },
     {
-      emoji: "⏰",
+      icon: Clock,
       title: "Falta de seguimiento",
       description:
         "Tareas, clientes o compromisos pueden quedar olvidados por falta de organización.",
     },
     {
-      emoji: "📈",
+      icon: TrendingUp,
       title: "Decisiones sin información",
       description:
         "La falta de reportes actualizados dificulta conocer qué ocurre realmente en la empresa.",
@@ -49,23 +50,24 @@ function ProblemSection() {
 
         <div className="grid gap-6 md:grid-cols-2">
 
-          {problems.map((problem) => (
-
+          {problems.map((problem) => {
+            const Icon = problem.icon;
+            return (
             <Card key={problem.title}>
 
-              <div className="text-4xl mb-4">{problem.emoji}</div>
+              <Icon size={40} className="text-blue-600 mb-4" />
 
               <h3 className="text-xl font-bold text-slate-900">
                 {problem.title}
               </h3>
 
-              <p className="mt-3 text-slate-600 leading-relaxed">
+              <p className="mt-3 text-slate-600 leading-relaxed text-justify">
                 {problem.description}
               </p>
 
             </Card>
-
-          ))}
+          );
+          })}
 
         </div>
 

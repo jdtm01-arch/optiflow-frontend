@@ -4,12 +4,18 @@ import {
   Workflow,
   BarChart3,
 } from "lucide-react";
+import { motion } from "framer-motion";
 
 function HeroVisual() {
   return (
-    <div className="relative w-full max-w-md">
+    <motion.div 
+      initial={{ opacity: 0, scale: 0.9 }}
+      animate={{ opacity: 1, scale: 1 }}
+      transition={{ delay: 0.3, duration: 0.6 }}
+      className="relative w-full max-w-2xl"
+    >
 
-      <div className="rounded-2xl border border-slate-700 bg-slate-900 p-8">
+      <div className="rounded-2xl border border-slate-700 bg-slate-900 p-12">
 
         <div className="grid gap-6">
 
@@ -62,7 +68,7 @@ function HeroVisual() {
 
       </div>
 
-    </div>
+    </motion.div>
   );
 }
 

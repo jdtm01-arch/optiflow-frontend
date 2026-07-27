@@ -41,12 +41,22 @@ function AboutSection() {
           />
         </div>
 
-        <div className="mb-16 max-w-3xl mx-auto text-center">
-
-          <p className="text-lg text-slate-600 leading-relaxed">
-            Soy una persona orientada a identificar problemas, ordenar procesos y buscar soluciones mediante tecnología.
-            Mi objetivo es ayudar a empresas a reducir tareas manuales, mejorar la organización y aprovechar mejor su información.
-          </p>
+        <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
+          
+          <div>
+            <img
+              src="https://source.unsplash.com/600x400?business,professional"
+              alt="Sobre mí"
+              className="rounded-lg shadow-md w-full h-80 object-cover"
+            />
+          </div>
+          
+          <div className="max-w-lg">
+            <p className="text-lg text-slate-600 leading-relaxed text-justify">
+              Soy una persona orientada a identificar problemas, ordenar procesos y buscar soluciones mediante tecnología.
+              Mi objetivo es ayudar a empresas a reducir tareas manuales, mejorar la organización y aprovechar mejor su información.
+            </p>
+          </div>
 
         </div>
 
@@ -60,7 +70,7 @@ function AboutSection() {
                 {item.title}
               </h3>
 
-              <p className="mt-4 text-slate-600 leading-relaxed">
+              <p className="mt-4 text-slate-600 leading-relaxed text-justify">
                 {item.description}
               </p>
 

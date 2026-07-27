@@ -13,7 +13,7 @@ function Card({ children, className = "" }: CardProps) {
       viewport={{ once: true, amount: 0.2 }}
       whileHover={{ scale: 1.02, y: -4 }}
       transition={{ duration: 0.4, ease: "easeOut" }}
-      className={`rounded-2xl border border-slate-200 p-8 bg-white shadow-md hover:shadow-xl transition ${className}`}
+      className={`rounded-2xl border border-slate-200 p-8 bg-white shadow-md hover:shadow-xl hover:border-blue-300 hover:bg-blue-50/40 transition-all duration-300 ${className}`}
     >
       {children}
     </motion.div>
