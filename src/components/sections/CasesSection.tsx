@@ -12,17 +12,7 @@ import Card from "../ui/Card";
 function CasesSection() {
 
   const cases = [
-    {
-      icon: Factory,
-      title: "Reporte automático de producción",
-      industry: "Empresa manufacturera",
-      problem:
-        "La gerencia recibe información de producción con retraso porque los datos se recopilan manualmente.",
-      solution:
-        "Registro digital de producción y generación automática de reportes para responsables.",
-      result:
-        "Mayor visibilidad operativa y decisiones basadas en información actualizada.",
-    },
+    
     {
       icon: Users,
       title: "Seguimiento comercial automatizado",

@@ -24,7 +24,7 @@ function Hero() {
               transition={{ delay: 0, duration: 0.5 }}
               className="mb-6"
             >
-              <Badge>✨ Automatización para tu negocio</Badge>
+              
             </motion.div>
 
             <motion.h1

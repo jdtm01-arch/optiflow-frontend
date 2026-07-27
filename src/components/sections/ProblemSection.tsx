@@ -42,7 +42,7 @@ function ProblemSection() {
           <SectionTitle
             title="Tu operación está siendo frenada por tareas manuales"
             description="Muchas empresas pierden tiempo y oportunidades no por falta de esfuerzo, sino por procesos que pueden ser mejorados."
-            badge="The Problem"
+            
             centered
           />
         </div>
