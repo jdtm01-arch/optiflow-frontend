@@ -73,58 +73,66 @@ function CasesSection() {
 
               <Card key={item.title}>
 
-                <div className="flex items-start gap-5">
+                  <div className="overflow-hidden rounded-lg">
+                    <img
+                      src={`https://source.unsplash.com/collection/190727/800x600?sig=${encodeURIComponent(item.title)}`}
+                      alt={item.title}
+                      className="w-full h-44 object-cover"
+                    />
+                  </div>
 
-                  <Icon
-                    size={40}
-                    className="text-blue-600 shrink-0"
-                  />
+                  <div className="flex items-start gap-5 mt-4">
 
-
-                  <div>
-
-                    <h3 className="text-xl font-bold">
-                      {item.title}
-                    </h3>
-
-
-                    <p className="mt-2 font-medium text-blue-600">
-                      {item.industry}
-                    </p>
+                    <Icon
+                      size={36}
+                      className="text-blue-600 shrink-0"
+                    />
 
 
-                    <div className="mt-5 space-y-3 text-slate-600">
+                    <div>
 
-                      <p>
-                        <strong>
-                          Problema:
-                        </strong>{" "}
-                        {item.problem}
+                      <h3 className="text-xl font-bold">
+                        {item.title}
+                      </h3>
+
+
+                      <p className="mt-2 font-medium text-blue-600">
+                        {item.industry}
                       </p>
 
 
-                      <p>
-                        <strong>
-                          Solución:
-                        </strong>{" "}
-                        {item.solution}
-                      </p>
+                      <div className="mt-5 space-y-3 text-slate-600">
+
+                        <p>
+                          <strong>
+                            Problema:
+                          </strong>{" "}
+                          {item.problem}
+                        </p>
 
 
-                      <p>
-                        <strong>
-                          Impacto:
-                        </strong>{" "}
-                        {item.result}
-                      </p>
+                        <p>
+                          <strong>
+                            Solución:
+                          </strong>{" "}
+                          {item.solution}
+                        </p>
+
+
+                        <p>
+                          <strong>
+                            Impacto:
+                          </strong>{" "}
+                          {item.result}
+                        </p>
+
+                      </div>
 
                     </div>
 
                   </div>
 
-                </div>
-
-              </Card>
+                </Card>
 
             );
 

@@ -1,6 +1,7 @@
 import Button from "../ui/Button";
 import Container from "../ui/Container";
 import HeroVisual from "./HeroVisual";
+import { motion } from "framer-motion";
 
 function Hero() {
   return (
@@ -16,23 +17,38 @@ function Hero() {
 
           <div>
 
-            <h1 className="text-5xl md:text-6xl font-bold leading-tight">
+            <motion.h1
+              initial={{ opacity: 0, y: 12 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.05, duration: 0.6 }}
+              className="text-5xl md:text-6xl font-bold leading-tight"
+            >
               Automatiza procesos.
               <br />
               Libera tiempo.
               <br />
               Haz crecer tu empresa.
-            </h1>
+            </motion.h1>
 
 
-            <p className="mt-6 text-lg text-slate-300">
+            <motion.p
+              initial={{ opacity: 0, y: 8 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.2, duration: 0.6 }}
+              className="mt-6 text-lg text-slate-300"
+            >
               Ayudo a empresas a ordenar procesos,
               reducir tareas manuales y aprovechar
               la tecnología mediante automatización.
-            </p>
+            </motion.p>
 
 
-            <div className="mt-8 flex flex-wrap gap-4">
+            <motion.div
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ delay: 0.35, duration: 0.5 }}
+              className="mt-8 flex flex-wrap gap-4"
+            >
 
               <Button>
                 Ver automatizaciones
@@ -43,7 +59,7 @@ function Hero() {
                 Contactarme
               </Button>
 
-            </div>
+            </motion.div>
 
           </div>
 
