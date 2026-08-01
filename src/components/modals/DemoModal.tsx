@@ -62,7 +62,7 @@ export default function DemoModal({ isOpen, onClose }: DemoModalProps) {
               <img
                 src={desktopImage}
                 alt="Demo seguimiento de abonados"
-                className="w-full h-auto max-h-[80vh] object-contain"
+                className="w-full h-auto max-h-[96vh] object-contain"
               />
             </div>
 
