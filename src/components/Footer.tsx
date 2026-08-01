@@ -58,24 +58,6 @@ function Footer() {
             <ul className="space-y-2 text-sm">
               <li><a href="#sobre-mi" className="hover:text-white transition">Sobre mí</a></li>
               <li><a href="#contacto" className="hover:text-white transition">Contacto</a></li>
-              <li><a href="#" className="hover:text-white transition">Blog</a></li>
-            </ul>
-
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, y: 8 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.15 }}
-          >
-
-            <h4 className="font-semibold text-white mb-4">Legal</h4>
-
-            <ul className="space-y-2 text-sm">
-              <li><a href="#" className="hover:text-white transition">Privacidad</a></li>
-              <li><a href="#" className="hover:text-white transition">Términos</a></li>
-              <li><a href="#" className="hover:text-white transition">Cookies</a></li>
             </ul>
 
           </motion.div>
@@ -84,11 +66,10 @@ function Footer() {
 
         <div className="border-t border-slate-800 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
-            <p>© 2025 Automation Lab. Todos los derechos reservados.</p>
+            <p>© 2026 Automation Lab. Todos los derechos reservados.</p>
             <div className="flex gap-4">
-              <a href="#" className="hover:text-white transition">Twitter</a>
-              <a href="#" className="hover:text-white transition">LinkedIn</a>
-              <a href="#" className="hover:text-white transition">GitHub</a>
+              <a href="https://www.linkedin.com/in/jose-tortolero-641b15a9" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">LinkedIn</a>
+              <button className="hover:text-white transition cursor-default">GitHub</button>
             </div>
           </div>
         </div>

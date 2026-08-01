@@ -108,7 +108,7 @@ function AutomationsSection() {
                   {automation.hasDemo ? (
                     <button onClick={() => setIsDemoOpen(true)}>
                       <Button variant="secondary">
-                        ▶ Ver demo
+                        ▶ Ver mas
                       </Button>
                     </button>
                   ) : (

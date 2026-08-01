@@ -15,9 +15,9 @@ function HeroVisual() {
       className="relative w-full max-w-2xl"
     >
 
-      <div className="rounded-2xl border border-slate-700 bg-slate-900 p-12">
+      <div className="rounded-2xl border border-slate-700 bg-slate-900 py-20 px-12">
 
-        <div className="grid gap-6">
+        <div className="grid gap-9">
 
 
           <div className="flex items-center gap-4">

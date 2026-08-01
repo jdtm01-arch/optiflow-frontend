@@ -30,28 +30,36 @@ function ContactSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
+          action="https://formspree.io/f/xzzygzzj"
+          method="POST"
           className="max-w-2xl mx-auto grid gap-4"
         >
 
           <input
             type="text"
+            name="name"
             placeholder="Nombre"
+            required
             className="rounded-lg px-4 py-3 bg-white/10 border border-slate-700 text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
           />
 
           <input
             type="email"
+            name="email"
             placeholder="Correo electrónico"
+            required
             className="rounded-lg px-4 py-3 bg-white/10 border border-slate-700 text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
           />
 
           <input
             type="text"
+            name="company"
             placeholder="Empresa"
             className="rounded-lg px-4 py-3 bg-white/10 border border-slate-700 text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
           />
 
           <select
+            name="automation_type"
             className="rounded-lg px-4 py-3 bg-white/10 border border-slate-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
           >
 
@@ -71,15 +79,19 @@ function ContactSection() {
 
           <textarea
             rows={5}
+            name="message"
             placeholder="Describe brevemente el proceso que quieres mejorar"
+            required
             className="rounded-lg px-4 py-3 bg-white/10 border border-slate-700 text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent resize-none"
           />
 
-          <div className="mt-4">
+          <div className="mt-4 flex justify-center">
 
-            <Button>
-              Enviar solicitud
-            </Button>
+            <button type="submit">
+              <Button>
+                Enviar solicitud
+              </Button>
+            </button>
 
           </div>
 

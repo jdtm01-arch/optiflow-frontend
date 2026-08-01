@@ -56,14 +56,17 @@ function Hero() {
               className="mt-8 flex flex-wrap gap-4"
             >
 
-              <Button>
-                Ver automatizaciones
-              </Button>
+              <a href="#automatizaciones">
+                <Button>
+                  Ver automatizaciones
+                </Button>
+              </a>
 
-
-              <Button variant="secondary">
-                Contactarme
-              </Button>
+              <a href="https://wa.me/51948206581" target="_blank" rel="noopener noreferrer">
+                <Button variant="secondary">
+                  💬 Contactarme por WhatsApp
+                </Button>
+              </a>
 
             </motion.div>
 
