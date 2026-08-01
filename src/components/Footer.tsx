@@ -19,7 +19,7 @@ function Footer() {
           >
 
             <h3 className="text-lg font-bold text-white mb-4">
-              Automation Lab
+              OptiFlow
             </h3>
 
             <p className="text-sm leading-relaxed">
@@ -68,7 +68,7 @@ function Footer() {
 
         <div className="border-t border-slate-800 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
-            <p>© 2026 Automation Lab. Todos los derechos reservados.</p>
+            <p>© 2026 OptiFlow. Todos los derechos reservados.</p>
             <div className="flex gap-4">
               <a href="https://www.linkedin.com/in/jose-tortolero-641b15a9" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">LinkedIn</a>
               <button className="hover:text-white transition cursor-default">GitHub</button>

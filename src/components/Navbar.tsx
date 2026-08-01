@@ -37,29 +37,20 @@ function Navbar() {
 
 
   return (
-    <header
-      className={`
-        fixed top-0 left-0 w-full z-50 transition-all duration-300
-        ${
-          scrolled
-            ? "bg-white/90 backdrop-blur shadow-sm border-b"
-            : "bg-transparent"
-        }
-      `}
-    >
+    <header className="fixed top-0 left-0 w-full z-50 h-16 bg-white/90 backdrop-blur shadow-sm border-b">
 
-      <nav className="max-w-7xl mx-auto px-6 py-3">
+      <nav className="max-w-7xl mx-auto px-6 h-full relative">
 
-        <div className="flex items-center justify-between">
+        <div className="flex items-center justify-between h-full">
 
 
           <HashLink smooth to="/#inicio"
           className="
-            text-xl font-bold text-blue-950 transition
+            flex items-center transition
           "
           onClick={closeMenu}
         >
-          Automation Lab
+          <img src="/images/logo.png" alt="OptiFlow Logo" className="h-10 w-auto" />
         </HashLink>
 
 
@@ -126,7 +117,7 @@ function Navbar() {
 
         {open && (
 
-          <div className="mt-4 rounded-xl bg-white shadow-lg p-5 flex flex-col gap-4 md:hidden">
+          <div className="absolute top-full left-0 right-0 mx-4 rounded-xl bg-white shadow-lg p-5 flex flex-col gap-4 md:hidden">
 
             <HashLink smooth to="/#inicio"
               className="text-slate-700 hover:text-blue-600 transition"
