@@ -1,27 +1,9 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { HashLink } from "react-router-hash-link";
 import { Menu, X } from "lucide-react";
 
 function Navbar() {
   const [open, setOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
-
-
-  useEffect(() => {
-
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 20);
-    };
-
-
-    window.addEventListener("scroll", handleScroll);
-
-
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-    };
-
-  }, []);
 
 
   const closeMenu = () => {
