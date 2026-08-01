@@ -2,6 +2,7 @@ import Button from "../ui/Button";
 import Container from "../ui/Container";
 import HeroVisual from "./HeroVisual";
 import { motion } from "framer-motion";
+import { MessageCircle } from "lucide-react";
 //import Badge from "../ui/Badge";
 
 function Hero() {
@@ -53,18 +54,19 @@ function Hero() {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.4, duration: 0.5 }}
-              className="mt-8 flex flex-wrap gap-4"
+              className="mt-8 flex flex-col md:flex-row gap-4 w-full md:w-auto"
             >
 
-              <a href="#automatizaciones">
+              <a href="#automatizaciones" className="w-full md:w-auto">
                 <Button>
                   Ver automatizaciones
                 </Button>
               </a>
 
-              <a href="https://wa.me/51948206581" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/51948206581" target="_blank" rel="noopener noreferrer" className="w-full md:w-auto">
                 <Button variant="secondary">
-                  💬 Contactarme por WhatsApp
+                  <MessageCircle size={20} className="inline mr-2" />
+                  Contactarme por WhatsApp
                 </Button>
               </a>
 

@@ -10,10 +10,10 @@ function Button({
 
   const styles = {
     primary:
-      "bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition",
+      "bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition cursor-pointer flex items-center justify-center w-full",
 
     secondary:
-      "border border-blue-600 text-blue-600 px-6 py-3 rounded-lg hover:bg-blue-50 transition",
+      "border border-blue-600 text-blue-600 px-6 py-3 rounded-lg hover:bg-blue-50 transition cursor-pointer flex items-center justify-center w-full",
   };
 
 

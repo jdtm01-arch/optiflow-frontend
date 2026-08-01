@@ -9,7 +9,7 @@ function Footer() {
 
       <Container>
 
-        <div className="grid gap-12 md:grid-cols-4 mb-12">
+        <div className="grid gap-12 md:grid-cols-2 mb-12">
 
 
           <motion.div
@@ -28,39 +28,41 @@ function Footer() {
 
           </motion.div>
 
-          <motion.div
-            initial={{ opacity: 0, y: 8 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.05 }}
-          >
+          <div className="flex md:justify-end gap-12">
+            <motion.div
+              initial={{ opacity: 0, y: 8 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.05 }}
+            >
 
-            <h4 className="font-semibold text-white mb-4">Navegación</h4>
+              <h4 className="font-semibold text-white mb-4">Navegación</h4>
 
-            <ul className="space-y-2 text-sm">
-              <li><a href="#inicio" className="hover:text-white transition">Inicio</a></li>
-              <li><a href="#automatizaciones" className="hover:text-white transition">Automatizaciones</a></li>
-              <li><a href="#servicios" className="hover:text-white transition">Servicios</a></li>
-              <li><a href="#casos" className="hover:text-white transition">Casos</a></li>
-            </ul>
+              <ul className="space-y-2 text-sm">
+                <li><a href="#inicio" className="hover:text-white transition cursor-pointer">Inicio</a></li>
+                <li><a href="#automatizaciones" className="hover:text-white transition cursor-pointer">Automatizaciones</a></li>
+                <li><a href="#servicios" className="hover:text-white transition cursor-pointer">Servicios</a></li>
+                <li><a href="#casos" className="hover:text-white transition cursor-pointer">Casos</a></li>
+              </ul>
 
-          </motion.div>
+            </motion.div>
 
-          <motion.div
-            initial={{ opacity: 0, y: 8 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.1 }}
-          >
+            <motion.div
+              initial={{ opacity: 0, y: 8 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.1 }}
+            >
 
-            <h4 className="font-semibold text-white mb-4">Empresa</h4>
+              <h4 className="font-semibold text-white mb-4">Empresa</h4>
 
-            <ul className="space-y-2 text-sm">
-              <li><a href="#sobre-mi" className="hover:text-white transition">Sobre mí</a></li>
-              <li><a href="#contacto" className="hover:text-white transition">Contacto</a></li>
-            </ul>
+              <ul className="space-y-2 text-sm">
+                <li><a href="#sobre-mi" className="hover:text-white transition cursor-pointer">Sobre mí</a></li>
+                <li><a href="#contacto" className="hover:text-white transition cursor-pointer">Contacto</a></li>
+              </ul>
 
-          </motion.div>
+            </motion.div>
+          </div>
 
         </div>
 

@@ -22,9 +22,9 @@ function HeroVisual() {
 
           <div className="flex items-center gap-4">
 
-            <Database className="text-blue-400" size={32} />
+            <Database className="text-blue-400" size={40} shrink-0 />
 
-            <span>
+            <span className="text-lg font-medium">
               Datos empresariales
             </span>
 
@@ -33,9 +33,9 @@ function HeroVisual() {
 
           <div className="flex items-center gap-4">
 
-            <Workflow className="text-blue-400" size={32} />
+            <Workflow className="text-blue-400" size={40} shrink-0 />
 
-            <span>
+            <span className="text-lg font-medium">
               Procesos automatizados
             </span>
 
@@ -44,9 +44,9 @@ function HeroVisual() {
 
           <div className="flex items-center gap-4">
 
-            <MessageCircle className="text-blue-400" size={32} />
+            <MessageCircle className="text-blue-400" size={40} shrink-0 />
 
-            <span>
+            <span className="text-lg font-medium">
               Comunicación automática
             </span>
 
@@ -55,9 +55,9 @@ function HeroVisual() {
 
           <div className="flex items-center gap-4">
 
-            <BarChart3 className="text-blue-400" size={32} />
+            <BarChart3 className="text-blue-400" size={40} shrink-0 />
 
-            <span>
+            <span className="text-lg font-medium">
               Información para decidir
             </span>
 
