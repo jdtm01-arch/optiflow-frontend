@@ -31,7 +31,7 @@ function AboutSection() {
   return (
     <section
       id="sobre-mi"
-      className="py-24 bg-slate-100"
+      className="py-24 bg-white"
     >
 
       <Container>

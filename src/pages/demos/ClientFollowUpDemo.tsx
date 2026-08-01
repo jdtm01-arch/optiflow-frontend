@@ -2,11 +2,24 @@ import Container from "../../components/ui/Container";
 import SectionTitle from "../../components/ui/SectionTitle";
 import { clients } from "./data/clients";
 import { useState } from "react";
+import { usePreloadImages } from "../../hooks/usePreloadImages";
 
 function ClientFollowUpDemo() {
   const [selectedClient, setSelectedClient] = useState(clients[0]);
   const [hasError, setHasError] = useState(false);
   const [status, setStatus] = useState(selectedClient.status);
+
+  // Preload demo images
+  usePreloadImages([
+    "/images/demos/1.png",
+    "/images/demos/2.png",
+    "/images/demos/3.png",
+    "/images/demos/4.png",
+    "/images/demos/5.png",
+    "/images/demos/6.png",
+    "/images/demos/7.png",
+    "/images/demos/seguimiento_de_abonados.png",
+  ]);
   return (
     <section className="py-24 bg-slate-50">
 

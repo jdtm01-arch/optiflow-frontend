@@ -28,7 +28,7 @@ function Footer() {
 
           </motion.div>
 
-          <div className="flex md:justify-end gap-12">
+          <div className="flex md:justify-end">
             <motion.div
               initial={{ opacity: 0, y: 8 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -42,23 +42,7 @@ function Footer() {
                 <li><a href="#inicio" className="hover:text-white transition cursor-pointer">Inicio</a></li>
                 <li><a href="#automatizaciones" className="hover:text-white transition cursor-pointer">Automatizaciones</a></li>
                 <li><a href="#servicios" className="hover:text-white transition cursor-pointer">Servicios</a></li>
-                <li><a href="#casos" className="hover:text-white transition cursor-pointer">Casos</a></li>
-              </ul>
-
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, y: 8 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.1 }}
-            >
-
-              <h4 className="font-semibold text-white mb-4">Empresa</h4>
-
-              <ul className="space-y-2 text-sm">
                 <li><a href="#sobre-mi" className="hover:text-white transition cursor-pointer">Sobre mí</a></li>
-                <li><a href="#contacto" className="hover:text-white transition cursor-pointer">Contacto</a></li>
               </ul>
 
             </motion.div>

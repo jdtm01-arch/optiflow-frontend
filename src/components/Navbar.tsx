@@ -71,24 +71,10 @@ function Navbar() {
             </HashLink>
 
 
-            <HashLink smooth to="/#casos"
-              className={linkClass}
-            >
-              Casos
-            </HashLink>
-
-
             <HashLink smooth to="/#sobre-mi"
               className={linkClass}
             >
               Sobre mí
-            </HashLink>
-
-
-            <HashLink smooth to="/#contacto"
-              className={linkClass}
-            >
-              Contacto
             </HashLink>
 
           </div>
@@ -125,27 +111,11 @@ function Navbar() {
             </HashLink>
 
 
-            <HashLink smooth to="/#casos"
-              className="text-slate-700 hover:text-blue-600 transition"
-              onClick={closeMenu}
-            >
-              Casos
-            </HashLink>
-
-
             <HashLink smooth to="/#sobre-mi"
               className="text-slate-700 hover:text-blue-600 transition"
               onClick={closeMenu}
             >
               Sobre mí
-            </HashLink>
-
-
-            <HashLink smooth to="/#contacto"
-              className="text-slate-700 hover:text-blue-600 transition"
-              onClick={closeMenu}
-            >
-              Contacto
             </HashLink>
 
 
