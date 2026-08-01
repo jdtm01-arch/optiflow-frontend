@@ -1,3 +1,4 @@
+import { useState } from "react";
 import {
   MessageCircle,
   ClipboardCheck,
@@ -9,18 +10,21 @@ import Container from "../ui/Container";
 import SectionTitle from "../ui/SectionTitle";
 import Card from "../ui/Card";
 import Button from "../ui/Button";
+import DemoModal from "../modals/DemoModal";
 
 
 function AutomationsSection() {
+  const [isDemoOpen, setIsDemoOpen] = useState(false);
 
   const automations = [
     {
       icon: MessageCircle,
-      title: "Seguimiento automático de clientes",
+      title: "Seguimiento inteligente de abonados",
       problem:
-        "Clientes interesados pueden quedar sin respuesta o seguimiento.",
+        "Después de una instalación, las empresas pueden perder visibilidad sobre la satisfacción del cliente y posibles fallas del servicio.",
       benefit:
-        "Recordatorios automáticos y alertas para que ninguna oportunidad se pierda.",
+        "Seguimiento automático, detección temprana de problemas y alertas al equipo responsable para actuar rápidamente.",
+      hasDemo: true,
     },
     {
       icon: ClipboardCheck,
@@ -101,9 +105,15 @@ function AutomationsSection() {
 
                 <div className="mt-6">
 
-                  <Button variant="secondary">
-                    ▶ Ver demo
-                  </Button>
+                  {automation.hasDemo ? (
+                    <button onClick={() => setIsDemoOpen(true)}>
+                      <Button variant="secondary">
+                        ▶ Ver demo
+                      </Button>
+                    </button>
+                  ) : (
+                    <div className="text-sm text-slate-500">Próximamente</div>
+                  )}
 
                 </div>
 
@@ -119,6 +129,8 @@ function AutomationsSection() {
 
 
       </Container>
+
+      <DemoModal isOpen={isDemoOpen} onClose={() => setIsDemoOpen(false)} />
 
     </section>
   );

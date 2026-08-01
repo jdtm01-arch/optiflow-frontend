@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { HashLink } from "react-router-hash-link";
 import { Menu, X } from "lucide-react";
 
 function Navbar() {
@@ -52,15 +53,14 @@ function Navbar() {
         <div className="flex items-center justify-between">
 
 
-          <a
-          href="#inicio"
+          <HashLink smooth to="/#inicio"
           className="
             text-xl font-bold text-blue-950 transition
           "
           onClick={closeMenu}
         >
           Automation Lab
-        </a>
+        </HashLink>
 
 
 
@@ -77,52 +77,46 @@ function Navbar() {
 
           <div className="hidden md:flex gap-6">
 
-            <a
-              href="#inicio"
+            <HashLink smooth to="/#inicio"              
               className={linkClass}
             >
               Inicio
-            </a>
+            </HashLink>
 
 
-            <a
-              href="#automatizaciones"
+            <HashLink smooth to="/#automatizaciones"              
               className={linkClass}
             >
               Automatizaciones
-            </a>
+            </HashLink>
 
 
-            <a
-              href="#servicios"
+            <HashLink smooth to="/#servicios"
               className={linkClass}
             >
               Servicios
-            </a>
+            </HashLink>
 
 
-            <a
-              href="#casos"
+            <HashLink smooth to="/#casos"
               className={linkClass}
             >
               Casos
-            </a>
+            </HashLink>
 
 
-            <a
-              href="#sobre-mi"
+            <HashLink smooth to="/#sobre-mi"
               className={linkClass}
             >
               Sobre mí
-            </a>
+            </HashLink>
 
 
-            <a
-              href="#contacto"
+            <HashLink smooth to="/#contacto"
               className={linkClass}
             >
               Contacto
-            </a>
+            </HashLink>
 
           </div>
 
@@ -134,59 +128,52 @@ function Navbar() {
 
           <div className="mt-4 rounded-xl bg-white shadow-lg p-5 flex flex-col gap-4 md:hidden">
 
-
-            <a
-              href="#inicio"
+            <HashLink smooth to="/#inicio"
               className="text-slate-700 hover:text-blue-600 transition"
               onClick={closeMenu}
             >
               Inicio
-            </a>
+            </HashLink>
 
 
-            <a
-              href="#automatizaciones"
+            <HashLink smooth to="/#automatizaciones"
               className="text-slate-700 hover:text-blue-600 transition"
               onClick={closeMenu}
             >
               Automatizaciones
-            </a>
+            </HashLink>
 
 
-            <a
-              href="#servicios"
+            <HashLink smooth to="/#servicios"
               className="text-slate-700 hover:text-blue-600 transition"
               onClick={closeMenu}
             >
               Servicios
-            </a>
+            </HashLink>
 
 
-            <a
-              href="#casos"
+            <HashLink smooth to="/#casos"
               className="text-slate-700 hover:text-blue-600 transition"
               onClick={closeMenu}
             >
               Casos
-            </a>
+            </HashLink>
 
 
-            <a
-              href="#sobre-mi"
+            <HashLink smooth to="/#sobre-mi"
               className="text-slate-700 hover:text-blue-600 transition"
               onClick={closeMenu}
             >
               Sobre mí
-            </a>
+            </HashLink>
 
 
-            <a
-              href="#contacto"
+            <HashLink smooth to="/#contacto"
               className="text-slate-700 hover:text-blue-600 transition"
               onClick={closeMenu}
             >
               Contacto
-            </a>
+            </HashLink>
 
 
           </div>

@@ -8,6 +8,7 @@ import Services from "../pages/Services";
 import Cases from "../pages/Cases";
 import Blog from "../pages/Blog";
 import Contact from "../pages/Contact";
+import ClientFollowUpDemo from "../pages/demos/ClientFollowUpDemo";
 
 function AppRoutes() {
   return (
@@ -41,6 +42,11 @@ function AppRoutes() {
           <Route 
             path="/contacto" 
             element={<Contact />} 
+          />
+
+          <Route 
+            path="/demos/seguimiento-abonados" 
+            element={<ClientFollowUpDemo />} 
           />
 
         </Route>
