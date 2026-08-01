@@ -2,7 +2,6 @@ import Button from "../ui/Button";
 import Container from "../ui/Container";
 import HeroVisual from "./HeroVisual";
 import { motion } from "framer-motion";
-import { MessageCircle } from "lucide-react";
 //import Badge from "../ui/Badge";
 
 function Hero() {
@@ -65,7 +64,7 @@ function Hero() {
 
               <a href="https://wa.me/51948206581" target="_blank" rel="noopener noreferrer" className="w-full md:w-auto">
                 <Button variant="secondary">
-                  <MessageCircle size={20} className="inline mr-2" />
+                  <img src="/images/whatsapp.png" alt="WhatsApp" className="w-5 h-5 inline mr-2" />
                   Contactarme por WhatsApp
                 </Button>
               </a>
