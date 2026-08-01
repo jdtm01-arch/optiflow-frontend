@@ -63,7 +63,7 @@ function Hero() {
               </a>
 
               <a href="https://wa.me/51948206581" target="_blank" rel="noopener noreferrer" className="w-full md:w-auto">
-                <Button variant="secondary">
+                <Button variant="whatsapp">
                   <img src="/images/whatsapp.png" alt="WhatsApp" className="w-5 h-5 inline mr-2" />
                   Contactarme por WhatsApp
                 </Button>
