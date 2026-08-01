@@ -47,7 +47,7 @@ export default function DemoModal({ isOpen, onClose }: DemoModalProps) {
             animate={{ scale: 1, opacity: 1 }}
             exit={{ scale: 0.9, opacity: 0 }}
             onClick={(e) => e.stopPropagation()}
-            className="relative w-full max-w-4xl mx-4 bg-white rounded-2xl shadow-2xl overflow-hidden"
+            className="relative w-full md:max-w-4xl mx-2 md:mx-4 bg-white rounded-2xl shadow-2xl overflow-hidden"
           >
             {/* Botón cerrar */}
             <button
@@ -78,7 +78,7 @@ export default function DemoModal({ isOpen, onClose }: DemoModalProps) {
                     animate={{ opacity: 1, x: 0 }}
                     exit={{ opacity: 0, x: -100 }}
                     transition={{ duration: 0.3 }}
-                    className="w-full h-auto max-h-[60vh] object-contain"
+                    className="w-full h-auto max-h-[72vh] object-contain"
                   />
                 </AnimatePresence>
 
